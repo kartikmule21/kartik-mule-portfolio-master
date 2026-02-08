@@ -6,18 +6,37 @@ Technologies Used : HTML and CSS
 
 About : A simple personal portfolio project which focuses on my skillset and experiences. 
 
+# Kartik – Portfolio🚀
 
-Home Section
-![image](https://github.com/R-Krishita/CODSOFT/assets/133895603/93c22261-d44b-4b28-ac4f-c2bf5607ef19)
+This is my personal portfolio website showcasing my projects, skills, and experience in web development.  
+The portfolio is designed with a modern UI, smooth animations, and responsive layout for all devices.
 
-About Me Section
-![image](https://github.com/R-Krishita/CODSOFT/assets/133895603/5f3ed932-57b0-4a92-9a87-f3d3c3ca8630)
+---
 
-Skills Section
-![image](https://github.com/R-Krishita/CODSOFT/assets/133895603/60670d5b-6b07-4ca3-afc2-ee7b322d478f)
+## 🌐 Live Demo
+🔗 
 
-Resume Section
-![image](https://github.com/R-Krishita/CODSOFT/assets/133895603/014b00e5-7cdb-450c-84da-fa897dfe9579)
 
-Contact Me Section
-![image](https://github.com/R-Krishita/CODSOFT/assets/133895603/ffa8981d-500c-4342-9d42-539c8523479b)
+---
+
+## 🛠 Tech Stack
+- **Frontend:** React, Vite
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React / React Icons
+- **Backend (Planned):** Node.js, Express.js
+- **Deployment:** Vercel (planned)
+
+---
+
+## ✨ Features
+- Responsive design (mobile, tablet, desktop)
+- Smooth animations and transitions
+- Projects and skills showcase
+- Contact section with social links
+- Clean and modern UI
+
+---
+
+## 📂 Project Structure
+

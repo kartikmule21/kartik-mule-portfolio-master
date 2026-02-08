@@ -72,13 +72,13 @@ You should see:
 
 1. **Terminal 1** (Frontend - already running):
    ```bash
-   cd c:\Projects\Krishita-Ravat-Portfolio
+   cd c:\Projects\Kartik-Mule-Portfolio
    npm run dev
    ```
 
 2. **Terminal 2** (Backend):
    ```bash
-   cd c:\Projects\Krishita-Ravat-Portfolio\server
+   cd c:\Projects\Kartik-Mule-portfolio\server
    npm start
    ```
 

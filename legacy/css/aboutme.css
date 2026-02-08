@@ -1,0 +1,56 @@
+
+/* About ME */
+.aboutme{
+    margin: 0px;
+    padding: 10px;
+    /* position: relative; */
+    /* top: 197px; */
+    height: 88vh;
+    width: 100vw;
+    background-color: rgba(235, 231, 231, 1);
+}
+.parenth1{
+    position: relative;
+    font-size: 80px;
+    right: 2vw;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.child{
+    margin: 10px;
+    padding: 10px;  
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    /* top: 30px; */
+    right: 2vw;
+}
+.child1{
+    margin: 20px;
+    padding: 50px;
+    height: 55vh;
+    width: 20vw;
+    border-radius: 15px;
+    position: relative;
+    /* left: 300px; */
+    background-color: rgba(218, 203, 203, 1);
+}
+.p-child{
+    font-size: 20px;
+}
+
+.ganimate{
+    animation: animategrad 1s cubic-bezier(0.62,-0.17, 0.36, 1.24) 1;
+}
+
+@keyframes animategrad
+{
+    from{
+        transform: translateX(100px) rotateY(-90deg);
+    }
+    to{
+        transform: translateX(0px) rotateY(0deg);
+    }
+}
